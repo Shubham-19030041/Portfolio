@@ -1,0 +1,16 @@
+img[src*="proj.jpg"] {
+  width: 400px;
+  height: 300px;
+}
+img[src*="proje.jpg"] {
+  width: 400px;
+  height: 300px;
+}
+img[src*="ports.png"] {
+  width: 400px;
+  height: 300px;
+}
+img[src*="spotify.png"] {
+  width: 400px;
+  height: 300px;
+}
